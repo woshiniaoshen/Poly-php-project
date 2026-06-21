@@ -1,0 +1,16 @@
+# Local configuration and secrets
+.env
+.env.*
+config.local.php
+
+# User uploads
+uploaded_pics/*
+!uploaded_pics/.gitkeep
+
+# Editor and operating-system files
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
